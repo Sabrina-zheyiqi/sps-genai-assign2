@@ -2,4 +2,8 @@
 
 ## environment install
 ```bash
-pip install torch torchvision fastapi uvicorn pillow
+pip install -r requirements.txt
+
+python train_cifar10.py
+
+uvicorn infer_api:app --reload
