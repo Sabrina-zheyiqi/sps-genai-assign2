@@ -1,0 +1,22 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Ignore virtual environments
+.venv/
+env/
+venv/
+pyvenv.cfg
+
+# Ignore datasets
+data/
+*.tar.gz
+*.zip
+
+# Ignore logs and checkpoints
+*.log
+*.pt
+*.pth
+!cnn_cifar10.pth
