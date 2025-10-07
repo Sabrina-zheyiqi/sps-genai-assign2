@@ -1,5 +1,5 @@
 # Assignment 2: CNN + CIFAR10 + API
 
-## environment intall
+## environment install
 ```bash
 pip install torch torchvision fastapi uvicorn pillow
